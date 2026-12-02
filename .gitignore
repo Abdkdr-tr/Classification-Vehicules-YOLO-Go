@@ -1,0 +1,25 @@
+# Secrets
+.env
+
+# Données (photos de véhicules : jamais publiées)
+images/
+*.jpg
+*.jpeg
+*.png
+!docs/*.png
+categories_vehicles.csv
+export.json
+
+# Modèles et entraînements
+*.pt
+*.onnx
+runs/
+datasets/
+coco8/
+
+# Python / Go
+__pycache__/
+.venv/
+*.exe
+go-backend/go-backend
+.vscode/
