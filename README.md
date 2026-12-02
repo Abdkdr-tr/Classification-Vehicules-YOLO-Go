@@ -1,6 +1,6 @@
-# Classification automatique de véhicules — Go + YOLO
+# Classification automatique de véhicules (Go + YOLO)
 
-> Projet réalisé pendant mon stage de développeur (intégration applicative et traitement de données) chez **Scheidt & Bachmann France**, de juillet à août 2026, dans le cadre de mon BUT Informatique (IUT de Villetaneuse).
+> Projet réalisé durant mon stage de développeur (intégration applicative et traitement de données) chez **Scheidt & Bachmann France**, de juillet à août 2026, dans le cadre de ma deuxième année de BUT en Informatique (IUT de Villetaneuse).
 
 À l'entrée d'un parking, une caméra photographie chaque véhicule. Les photos sont enregistrées dans une base **Oracle** (colonne binaire `LONG RAW`), mais la base ne dit pas **de quel type de véhicule** il s'agit. Ce programme lit chaque image, la fait analyser par un modèle de vision **YOLO**, puis enregistre sa catégorie : **auto**, **moto** ou **camionnette**. Une image sans véhicule est marquée **camera error**.
 
@@ -90,4 +90,4 @@ Pour tester le projet, utilisez votre propre base Oracle et vos propres images :
 - **Demander l'unité d'une exigence chiffrée** : les 30 secondes s'appliquaient à une image, pas à tout le lot.
 
 ---
-*Auteur : Kadir Cassel — BUT Informatique, IUT de Villetaneuse*
+*Auteur : Kadir Cassel - BUT Informatique, IUT de Villetaneuse*
